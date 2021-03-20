@@ -1,3 +1,4 @@
+import utils.session
 import os
 from flask import Flask, render_template, redirect, url_for, request, flash
 from flask_pymongo import PyMongo, DESCENDING
